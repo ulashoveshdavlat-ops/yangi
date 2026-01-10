@@ -50,9 +50,9 @@
 #     print(a_li)
 #   else:
 #     print(a_siz)
-students=['durbek','javohir','javohir','azamat','eshdavlat','odiljon','samandar','nurilloh']
-a=[]
-for s in students:
-    a.append(len(s))
-print(a)
+# students=['durbek','javohir','javohir','azamat','eshdavlat','odiljon','samandar','nurilloh']
+# a=[]
+# for s in students:
+#     a.append(len(s))
+# print(a)
 

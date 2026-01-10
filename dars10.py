@@ -60,3 +60,13 @@
 #     cb=c-cd
 #     print(cb)
 # print(count())
+# def data(name, age, *hobbiy):
+#     print(f"""
+#     Ism:{name.title()}
+#     Yosh:{age}
+#     Hunar:{hobbiy}
+#
+#     """)
+#
+# data("nurulloh", 20, 'nos', 'elektron sigara', 'pubg', 'cs go', 'gta5')
+# pass
